@@ -1,0 +1,15 @@
+{
+  "name": "nodeexpress-tutorial",
+  "version": "1.0.0",
+  "description": "",
+  "main": "1-intro.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "lodash": "^4.18.1"
+  }
+}
